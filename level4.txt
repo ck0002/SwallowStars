@@ -1,0 +1,43 @@
+# Level 4 configuration (Expert)
+width=110
+height=28
+level_time=180
+star_quota=50
+
+# Gracz (Mniej życia na start)
+swallow_start_life=3
+swallow_speed_min=2
+swallow_speed_max=7
+
+# Gwiazdy
+stars_speed=3
+
+# Wrogowie 
+hunter_count=5
+hunter_type=3,4
+hunter_speed=2
+hunter_spawn_interval=1
+hunter_escalate=1
+hunter_escalate_interval=6
+hunter_escalate_bounces=3
+hunter_escalate_count=1
+hunter_damage=2
+
+# Boss AKTYWNY
+boss_eagle=1
+boss_damage=2
+wind_gust_intensity=4
+night_fog=10
+
+# Pomoc (Ostatnia deska ratunku)
+friendly_albatross=1
+
+# Wizualne
+color_hunter_types=1,5,3,4,6
+color_star=10
+color_albatross=6
+color_boss=5
+color_swallow=9
+score_weight=5,3,5,5
+ranking_file=ranking.txt
+ascii_animation=1

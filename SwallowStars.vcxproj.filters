@@ -1,0 +1,177 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="config">
+      <UniqueIdentifier>{3148ef0a-e7fe-4f1f-917b-42569b872ec2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="config\logs">
+      <UniqueIdentifier>{75aa4db7-9cdc-46e5-b518-1ad6ffaa4c72}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="io">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="engine">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="entites">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="data">
+      <UniqueIdentifier>{d21e32f2-5cac-42f3-a9dc-4019b1be10ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="utils">
+      <UniqueIdentifier>{78239c39-24d1-40ab-af05-ee55285893a9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="tests">
+      <UniqueIdentifier>{d0de66a7-968a-497e-b6c2-f311b5011e32}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="hunters.cpp">
+      <Filter>entites</Filter>
+    </ClCompile>
+    <ClCompile Include="stars.cpp">
+      <Filter>entites</Filter>
+    </ClCompile>
+    <ClCompile Include="swallow.cpp">
+      <Filter>entites</Filter>
+    </ClCompile>
+    <ClCompile Include="SwallowStars.cpp" />
+    <ClCompile Include="gameloop.cpp">
+      <Filter>engine</Filter>
+    </ClCompile>
+    <ClCompile Include="timers.cpp">
+      <Filter>engine</Filter>
+    </ClCompile>
+    <ClCompile Include="replay_logger.cpp">
+      <Filter>data</Filter>
+    </ClCompile>
+    <ClCompile Include="rng.cpp">
+      <Filter>engine</Filter>
+    </ClCompile>
+    <ClCompile Include="render.cpp">
+      <Filter>io</Filter>
+    </ClCompile>
+    <ClCompile Include="input.cpp">
+      <Filter>io</Filter>
+    </ClCompile>
+    <ClCompile Include="statusbar.cpp">
+      <Filter>io</Filter>
+    </ClCompile>
+    <ClCompile Include="albatros.cpp">
+      <Filter>entites</Filter>
+    </ClCompile>
+    <ClCompile Include="boss.cpp">
+      <Filter>entites</Filter>
+    </ClCompile>
+    <ClCompile Include="config.cpp">
+      <Filter>data</Filter>
+    </ClCompile>
+    <ClCompile Include="level_loadaer.cpp">
+      <Filter>data</Filter>
+    </ClCompile>
+    <ClCompile Include="ranking.cpp">
+      <Filter>data</Filter>
+    </ClCompile>
+    <ClCompile Include="occupancy.cpp">
+      <Filter>utils</Filter>
+    </ClCompile>
+    <ClCompile Include="hunters_types.cpp">
+      <Filter>entites</Filter>
+    </ClCompile>
+    <ClCompile Include="fog.cpp">
+      <Filter>engine</Filter>
+    </ClCompile>
+    <ClCompile Include="entites.cpp">
+      <Filter>entites</Filter>
+    </ClCompile>
+    <ClCompile Include="wind_gust.cpp">
+      <Filter>engine</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\Downloads\drive-download-20251113T142220Z-1-001\config.h">
+      <Filter>data</Filter>
+    </ClInclude>
+    <ClInclude Include="stars.h">
+      <Filter>entites</Filter>
+    </ClInclude>
+    <ClInclude Include="swallow.h">
+      <Filter>entites</Filter>
+    </ClInclude>
+    <ClInclude Include="hunters.h">
+      <Filter>entites</Filter>
+    </ClInclude>
+    <ClInclude Include="gameloop.h">
+      <Filter>engine</Filter>
+    </ClInclude>
+    <ClInclude Include="timers.h">
+      <Filter>engine</Filter>
+    </ClInclude>
+    <ClInclude Include="replay_logger.h">
+      <Filter>data</Filter>
+    </ClInclude>
+    <ClInclude Include="rng.h">
+      <Filter>engine</Filter>
+    </ClInclude>
+    <ClInclude Include="render.h">
+      <Filter>io</Filter>
+    </ClInclude>
+    <ClInclude Include="input.h">
+      <Filter>io</Filter>
+    </ClInclude>
+    <ClInclude Include="statusbar.h">
+      <Filter>io</Filter>
+    </ClInclude>
+    <ClInclude Include="albatros.h">
+      <Filter>entites</Filter>
+    </ClInclude>
+    <ClInclude Include="boss.h">
+      <Filter>entites</Filter>
+    </ClInclude>
+    <ClInclude Include="level_loader.h">
+      <Filter>data</Filter>
+    </ClInclude>
+    <ClInclude Include="ranking.h">
+      <Filter>data</Filter>
+    </ClInclude>
+    <ClInclude Include="occupancy.h">
+      <Filter>utils</Filter>
+    </ClInclude>
+    <ClInclude Include="hunters_types.h">
+      <Filter>entites</Filter>
+    </ClInclude>
+    <ClInclude Include="fog.h">
+      <Filter>engine</Filter>
+    </ClInclude>
+    <ClInclude Include="entites.h">
+      <Filter>entites</Filter>
+    </ClInclude>
+    <ClInclude Include="wind_gust.h">
+      <Filter>engine</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="..\..\..\Downloads\drive-download-20251113T142220Z-1-001\level1.txt">
+      <Filter>config</Filter>
+    </Text>
+    <Text Include="..\..\..\Downloads\drive-download-20251113T142220Z-1-001\level2.txt">
+      <Filter>config</Filter>
+    </Text>
+    <Text Include="..\..\..\Downloads\drive-download-20251113T142220Z-1-001\level3.txt">
+      <Filter>config</Filter>
+    </Text>
+    <Text Include="..\..\..\Downloads\drive-download-20251113T142220Z-1-001\level4.txt">
+      <Filter>config</Filter>
+    </Text>
+    <Text Include="..\..\..\Downloads\drive-download-20251113T142220Z-1-001\level5.txt">
+      <Filter>config</Filter>
+    </Text>
+    <Text Include="ranking.txt">
+      <Filter>config</Filter>
+    </Text>
+  </ItemGroup>
+</Project>

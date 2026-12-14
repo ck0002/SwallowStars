@@ -1,0 +1,44 @@
+# Level 2 configuration (Medium)
+width=90
+height=25
+level_time=140
+star_quota=25
+
+# Gracz
+swallow_start_life=4
+swallow_speed_min=1
+swallow_speed_max=5
+
+# Gwiazdy
+stars_speed=2
+
+# Wrogowie (Średnia ilość, typy 1 i 2)
+hunter_count=3
+hunter_type=1,2
+hunter_speed=1
+hunter_spawn_interval=1
+# Co 30 sekund dochodzi nowy wróg
+hunter_escalate=1
+hunter_escalate_interval=30
+hunter_escalate_bounces=1
+hunter_escalate_count=1
+hunter_damage=1
+
+# Boss i Środowisko
+boss_eagle=0
+boss_damage=0
+wind_gust_intensity=1
+night_fog=0
+
+# Pomoc
+friendly_albatross=2
+
+# Wizualne
+color_hunter_types=1,2,3,4,5
+color_star=10
+color_albatross=6
+color_boss=5
+color_swallow=9
+score_weight=2,1,2,2
+ranking_file=ranking.txt
+ascii_animation=1

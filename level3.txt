@@ -1,0 +1,45 @@
+# Level 3 configuration (Hard)
+width=100
+height=26
+level_time=160
+star_quota=40
+
+# Gracz
+swallow_start_life=4
+swallow_speed_min=1
+swallow_speed_max=6
+
+# Gwiazdy (Spadają szybciej)
+stars_speed=2
+
+# Wrogowie (Szybsi, typy 2 i 3)
+hunter_count=4
+hunter_type=2,3
+hunter_speed=1
+hunter_spawn_interval=1
+# Eskalacja co 20 sekund
+hunter_escalate=1
+hunter_escalate_interval=7
+hunter_escalate_bounces=2
+hunter_escalate_count=1
+hunter_damage=1
+
+# Boss i Środowisko
+boss_eagle=0
+boss_damage=0
+wind_gust_intensity=3
+# Mgła zaczyna działać (ogranicza mapę o 5 kratek max)
+night_fog=5
+
+# Pomoc
+friendly_albatross=1
+
+# Wizualne
+color_hunter_types=1,5,3,4,6
+color_star=10
+color_albatross=6
+color_boss=5
+color_swallow=9
+score_weight=3,2,3,3
+ranking_file=ranking.txt
+ascii_animation=1
